@@ -8,7 +8,6 @@ def validate(df: pd.DataFrame, target: str = "diagnosis") -> None:
     assert len(df) >= EXPECTED_ROWS_MIN, "Trop peu de patients."
     assert target in df.columns, f"Colonne cible {target} absente."
     assert df[target].isin([0, 1]).all(), "La cible doit valoir 0 ou 1."
-    # TODO (tâche 1) : ajoutez ici un contrôle « aucune valeur manquante »
     assert df.isnull().sum().sum() == 0, "Il y a des valeurs manquantes dans le dataset."
 
 if __name__ == "__main__":

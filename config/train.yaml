@@ -4,7 +4,7 @@ data:
   drop: ["patient_id"]
 split:
   test_size: 0.2
-  random_state: 42      # À REMPLACER par la graine de votre sujet
+  random_state: 42              # À REMPLACER par la graine de votre sujet
   stratify: true
 model:
   n_estimators: 100
